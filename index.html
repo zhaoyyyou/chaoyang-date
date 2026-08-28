@@ -1,0 +1,946 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#183b36">
+  <meta name="description" content="8月29日北京朝阳大悦城一日约会互动攻略：烤鱼、星河湾生态公园、逛店与电影。">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <title>8.29 朝阳大悦城 · 一日约会</title>
+  <style>
+    :root {
+      --paper: #fbfaf6;
+      --paper-deep: #f1eee6;
+      --ink: #203b36;
+      --ink-soft: #56706a;
+      --muted: #71807b;
+      --line: #d9e4de;
+      --moss: #183b36;
+      --moss-2: #2a6255;
+      --red: #c84d34;
+      --red-dark: #9f3927;
+      --sun: #e7b642;
+      --sun-soft: #fff2c9;
+      --mint: #e4efe8;
+      --white: #fff;
+      --shadow: 0 18px 50px rgba(24, 59, 54, .11);
+      --shadow-small: 0 8px 24px rgba(24, 59, 54, .09);
+      --radius: 14px;
+      --max: 1440px;
+      --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      --serif: "Songti SC", "STSong", Georgia, serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: var(--sans);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    body::selection { background: var(--sun); color: var(--ink); }
+    a { color: inherit; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    button { font: inherit; }
+    button, a[href] { cursor: pointer; }
+    :focus-visible { outline: 3px solid #6caaa0; outline-offset: 3px; }
+    .skip-link {
+      position: fixed; left: 14px; top: -60px; z-index: 100;
+      background: var(--sun); color: var(--ink); padding: 9px 13px;
+      border-radius: 6px; font-weight: 700;
+    }
+    .skip-link:focus { top: 14px; }
+
+    .site-header {
+      position: sticky; top: 0; z-index: 30;
+      height: 64px; background: rgba(251, 250, 246, .94);
+      border-bottom: 1px solid var(--line); backdrop-filter: blur(14px);
+    }
+    .header-inner {
+      max-width: var(--max); height: 100%; margin: 0 auto; padding: 0 28px;
+      display: flex; align-items: center; justify-content: space-between; gap: 20px;
+    }
+    .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }
+    .brand-mark {
+      width: 30px; height: 30px; display: grid; place-items: center;
+      border-radius: 50%; background: var(--moss); color: var(--paper); font-weight: 800;
+      font-size: 12px; letter-spacing: .02em;
+    }
+    .brand-text { font-size: 12px; letter-spacing: .13em; font-weight: 800; }
+    .main-nav { display: flex; align-items: center; gap: 3px; }
+    .main-nav a {
+      padding: 8px 12px; color: var(--ink-soft); text-decoration: none; font-size: 13px;
+      border-radius: 8px; transition: background .16s ease, color .16s ease;
+    }
+    .main-nav a:hover, .main-nav a[aria-current="true"] { color: var(--moss); background: var(--mint); }
+    .header-actions { display: flex; gap: 8px; align-items: center; }
+    .icon-button {
+      min-height: 38px; border: 1px solid var(--line); background: var(--white); color: var(--ink);
+      border-radius: 8px; padding: 7px 11px; font-size: 13px; font-weight: 700;
+      transition: transform .16s ease, border-color .16s ease, background .16s ease;
+    }
+    .icon-button:hover { transform: translateY(-1px); border-color: var(--moss-2); background: var(--mint); }
+
+    .page { max-width: var(--max); margin: 0 auto; padding: 0 28px 80px; }
+    .hero {
+      min-height: 400px; margin: 22px 0 18px; position: relative; overflow: hidden;
+      display: flex; align-items: flex-end; border-radius: 18px; isolation: isolate;
+      background: url("assets/park-lawn.jpg") center 58% / cover no-repeat;
+      box-shadow: var(--shadow);
+    }
+    .hero::before { content: ""; position: absolute; inset: 0; background: rgba(15, 41, 37, .56); z-index: -1; }
+    .hero::after {
+      content: ""; position: absolute; width: 180px; height: 180px; right: 7%; top: 9%;
+      border: 1px solid rgba(255,255,255,.35); border-radius: 50%; opacity: .55;
+    }
+    .hero-content { max-width: 780px; padding: 42px 48px 45px; color: var(--white); }
+    .eyebrow { margin: 0 0 10px; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; opacity: .88; }
+    h1, h2, h3, p { margin-top: 0; }
+    .hero h1 { margin-bottom: 14px; font-family: var(--serif); font-size: clamp(36px, 5vw, 70px); line-height: 1.08; letter-spacing: .01em; }
+    .hero-lede { max-width: 680px; margin-bottom: 22px; color: rgba(255,255,255,.9); font-size: 16px; line-height: 1.8; }
+    .meta-row, .tag-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .meta-pill, .tag {
+      display: inline-flex; align-items: center; min-height: 31px; padding: 5px 10px;
+      border: 1px solid rgba(255,255,255,.25); border-radius: 999px; font-size: 12px;
+      background: rgba(255,255,255,.12); color: var(--white);
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+    .primary-button, .secondary-button {
+      min-height: 44px; padding: 9px 16px; border-radius: 8px; border: 1px solid transparent;
+      text-decoration: none; font-size: 14px; font-weight: 800; display: inline-flex; align-items: center; gap: 8px;
+      transition: transform .16s ease, background .16s ease;
+    }
+    .primary-button { background: var(--sun); color: var(--ink); }
+    .secondary-button { background: rgba(255,255,255,.12); color: var(--white); border-color: rgba(255,255,255,.45); }
+    .primary-button:hover, .secondary-button:hover { transform: translateY(-2px); }
+    .hero-note {
+      position: absolute; right: 30px; bottom: 30px; max-width: 250px; padding: 12px 14px;
+      border-left: 3px solid var(--sun); color: rgba(255,255,255,.85); font-size: 12px; line-height: 1.6;
+      background: rgba(24, 59, 54, .7);
+    }
+
+    .status-strip {
+      display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+      padding: 11px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--white);
+      color: var(--muted); font-size: 12px;
+    }
+    .status-live { display: inline-flex; align-items: center; gap: 7px; }
+    .status-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--moss-2); box-shadow: 0 0 0 4px var(--mint); }
+    .status-strip a { color: var(--moss-2); font-weight: 700; text-decoration: none; }
+    .status-strip a:hover { text-decoration: underline; }
+
+    .departure-planner {
+      margin: 14px 0 18px; padding: 17px 18px 16px; border: 1px solid #b9d5c9;
+      border-radius: 12px; background: var(--mint);
+    }
+    .departure-planner-head { display: flex; align-items: baseline; justify-content: space-between; gap: 14px; margin-bottom: 12px; }
+    .departure-planner h2 { margin: 0; font-family: var(--serif); font-size: 24px; line-height: 1.2; }
+    .departure-planner-head p { margin: 0; color: var(--ink-soft); font-size: 12px; }
+    .departure-form { display: grid; grid-template-columns: minmax(220px, 1.55fr) minmax(145px, .72fr) minmax(220px, 1.15fr) auto; gap: 9px; align-items: end; }
+    .departure-field { display: grid; gap: 5px; }
+    .departure-field label { color: var(--ink-soft); font-size: 11px; font-weight: 800; }
+    .departure-field input, .departure-field select { width: 100%; min-height: 40px; padding: 7px 9px; border: 1px solid #b9d5c9; border-radius: 7px; background: var(--white); color: var(--ink); font: inherit; font-size: 13px; }
+    .departure-field input:focus, .departure-field select:focus { border-color: var(--moss-2); outline: 2px solid rgba(42,98,85,.18); outline-offset: 1px; }
+    .departure-result { min-height: 40px; padding: 6px 10px; border-radius: 7px; background: var(--moss); color: var(--white); white-space: normal; }
+    .departure-result small { display: block; opacity: .78; font-size: 10px; line-height: 1.1; }
+    .departure-result strong { display: block; margin-top: 1px; overflow-wrap: anywhere; font-size: 16px; line-height: 1.2; font-variant-numeric: tabular-nums; }
+    .departure-origin-line { display: block; max-width: 180px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .departure-origin-line a { color: var(--white); text-decoration: underline; text-underline-offset: 2px; }
+    .departure-actions { display: flex; gap: 7px; flex-wrap: wrap; }
+    .departure-actions .primary-button, .departure-actions .text-button { min-height: 40px; white-space: nowrap; }
+    .departure-actions .primary-button { border: 0; }
+    .departure-privacy { margin: 11px 0 0; color: var(--ink-soft); font-size: 11px; line-height: 1.55; }
+    .departure-privacy strong { color: var(--moss); }
+    .departure-feedback { margin: 7px 0 0; min-height: 18px; color: var(--red-dark); font-size: 11px; }
+    .departure-feedback:empty { min-height: 0; margin-top: 0; }
+
+    .quick-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 18px 0 28px; }
+    .quick-card {
+      min-height: 104px; padding: 16px; border-left: 4px solid var(--moss-2); background: var(--white);
+      box-shadow: var(--shadow-small); border-radius: 10px;
+    }
+    .quick-card:nth-child(2) { border-left-color: var(--red); }
+    .quick-card:nth-child(3) { border-left-color: var(--sun); }
+    .quick-label { color: var(--muted); font-size: 11px; letter-spacing: .09em; text-transform: uppercase; }
+    .quick-value { margin: 5px 0 2px; font-size: 18px; font-weight: 800; }
+    .quick-detail { color: var(--muted); font-size: 12px; }
+
+    .workspace { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(420px, .95fr); gap: 24px; align-items: start; }
+    .content-column { min-width: 0; }
+    .map-column { position: sticky; top: 86px; min-width: 0; }
+    .section { scroll-margin-top: 86px; margin-bottom: 28px; }
+    .section-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin: 0 0 14px; }
+    .section-heading h2 { margin: 0; font-family: var(--serif); font-size: clamp(25px, 3vw, 36px); line-height: 1.15; }
+    .section-kicker { margin: 0 0 4px; color: var(--red); font-size: 11px; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
+    .section-heading p { max-width: 360px; margin: 0; color: var(--muted); font-size: 12px; text-align: right; }
+
+    .timeline-wrap { position: relative; padding-left: 26px; }
+    .timeline-wrap::before { content: ""; position: absolute; left: 7px; top: 15px; bottom: 18px; width: 2px; background: var(--line); }
+    .timeline-card {
+      position: relative; margin-bottom: 12px; padding: 16px 17px 14px; background: var(--white);
+      border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 5px 18px rgba(24,59,54,.045);
+      transition: border-color .16s ease, box-shadow .16s ease, transform .16s ease;
+    }
+    .timeline-card::before {
+      content: ""; position: absolute; left: -24px; top: 21px; width: 12px; height: 12px;
+      border: 3px solid var(--paper); border-radius: 50%; background: var(--moss-2); box-shadow: 0 0 0 1px var(--moss-2);
+    }
+    .timeline-card.important::before { background: var(--red); box-shadow: 0 0 0 1px var(--red); }
+    .timeline-card.active { border-color: var(--moss-2); box-shadow: 0 12px 30px rgba(24,59,54,.14); transform: translateX(2px); }
+    .timeline-card.done { opacity: .68; }
+    .timeline-card.done .timeline-title { text-decoration: line-through; text-decoration-color: var(--moss-2); }
+    .timeline-head { display: flex; align-items: baseline; gap: 13px; flex-wrap: wrap; }
+    .timeline-time { min-width: 84px; color: var(--moss-2); font-size: 17px; font-weight: 850; font-variant-numeric: tabular-nums; }
+    .timeline-title { margin: 0; font-size: 17px; line-height: 1.35; }
+    .timeline-detail { margin: 8px 0 10px; color: var(--muted); font-size: 13px; line-height: 1.72; }
+    .timeline-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+    .tag-row .tag { min-height: 25px; padding: 3px 8px; background: var(--mint); border: 0; color: var(--moss-2); font-size: 11px; }
+    .tag-row .tag.red { background: #f9e2dc; color: var(--red-dark); }
+    .card-actions { display: flex; gap: 7px; }
+    .text-button {
+      min-height: 32px; padding: 5px 9px; border: 1px solid var(--line); border-radius: 7px;
+      background: var(--paper); color: var(--ink-soft); font-size: 12px; font-weight: 750;
+    }
+    .text-button:hover { background: var(--mint); border-color: var(--moss-2); color: var(--moss); }
+    .text-button.planb { color: var(--red-dark); border-color: #efc1b6; background: #fff8f5; }
+    .planb-panel { display: none; margin-top: 10px; padding: 9px 11px; border-left: 3px solid var(--red); background: #fff5f0; color: var(--red-dark); font-size: 12px; line-height: 1.6; }
+    .planb-panel.open { display: block; }
+
+    .map-card { overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: var(--white); box-shadow: var(--shadow); }
+    .map-card-head { padding: 16px 17px 12px; border-bottom: 1px solid var(--line); }
+    .map-title-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .map-card h2 { margin: 0; font-family: var(--serif); font-size: 28px; }
+    .map-subtitle { margin: 4px 0 0; color: var(--muted); font-size: 12px; }
+    .map-tools { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 13px; }
+    .filter-button {
+      min-height: 34px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 7px;
+      background: var(--paper); color: var(--ink-soft); font-size: 12px; font-weight: 750;
+    }
+    .filter-button[aria-pressed="true"] { background: var(--moss); border-color: var(--moss); color: var(--white); }
+    .map-canvas { position: relative; margin: 14px; overflow: hidden; border-radius: 10px; background: #edf2ed; }
+    .map-canvas svg { display: block; width: 100%; height: auto; min-height: 290px; }
+    .map-grid { stroke: #d3dfd8; stroke-width: 1; opacity: .65; }
+    .map-road { fill: none; stroke: #c4d0c8; stroke-width: 8; stroke-linecap: round; }
+    .map-road.small { stroke-width: 4; }
+    .map-route { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-width: 7; }
+    .map-route.main { stroke: var(--moss-2); }
+    .map-route.backup { stroke: var(--red); stroke-dasharray: 12 10; opacity: .72; }
+    .map-route.hidden, .map-marker.hidden { display: none; }
+    .map-label { fill: var(--ink); font-size: 14px; font-weight: 800; }
+    .map-small-label { fill: var(--muted); font-size: 11px; }
+    .map-marker { cursor: pointer; transition: opacity .16s ease; }
+    .map-marker circle.outer { fill: var(--white); stroke: var(--moss-2); stroke-width: 3; }
+    .map-marker circle.inner { fill: var(--moss-2); }
+    .map-marker.important circle.outer { stroke: var(--red); }
+    .map-marker.important circle.inner { fill: var(--red); }
+    .map-marker.active circle.outer { stroke: var(--sun); stroke-width: 5; }
+    .map-info { margin: 0 14px 14px; padding: 13px; border-radius: 9px; background: var(--mint); }
+    .map-info-kicker { color: var(--moss-2); font-size: 11px; font-weight: 800; letter-spacing: .08em; }
+    .map-info h3 { margin: 3px 0 3px; font-size: 17px; }
+    .map-info p { margin: 0; color: var(--ink-soft); font-size: 12px; line-height: 1.65; }
+    .map-info-actions { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 9px; }
+    .map-legend { display: flex; flex-wrap: wrap; gap: 13px; padding: 0 17px 15px; color: var(--muted); font-size: 11px; }
+    .legend-item { display: inline-flex; align-items: center; gap: 6px; }
+    .legend-line { width: 22px; height: 3px; border-radius: 3px; background: var(--moss-2); }
+    .legend-line.backup { background: repeating-linear-gradient(90deg, var(--red) 0 7px, transparent 7px 12px); }
+    .map-foot { padding: 11px 17px; border-top: 1px solid var(--line); color: var(--muted); font-size: 11px; line-height: 1.55; }
+
+    .photo-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 12px; }
+    figure.photo { margin: 0; overflow: hidden; border-radius: 12px; background: var(--paper-deep); }
+    figure.photo img { display: block; width: 100%; aspect-ratio: 1.34 / 1; object-fit: cover; }
+    figure.photo figcaption { padding: 9px 11px; color: var(--muted); font-size: 11px; }
+    .info-panel { padding: 17px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); }
+    .info-panel + .info-panel { margin-top: 12px; }
+    .info-panel h3 { margin-bottom: 8px; font-size: 18px; }
+    .info-panel p, .info-panel li { color: var(--muted); font-size: 13px; line-height: 1.72; }
+    .info-panel ul { margin: 7px 0 0; padding-left: 18px; }
+    .callout { border-left: 4px solid var(--sun); background: var(--sun-soft); }
+    .callout.warning { border-left-color: var(--red); background: #fff0ea; }
+    .inline-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 11px; }
+    .inline-link { color: var(--moss-2); font-size: 12px; font-weight: 750; text-underline-offset: 3px; }
+
+    .queue-radar {
+      margin-top: 12px; overflow: hidden; border: 1px solid #b9d5c9; border-radius: var(--radius);
+      background: var(--white); box-shadow: 0 8px 24px rgba(24,59,54,.07);
+    }
+    .queue-radar-head {
+      display: flex; align-items: flex-start; justify-content: space-between; gap: 14px;
+      padding: 15px 17px 13px; border-bottom: 1px solid #cfe1d7; background: var(--mint);
+    }
+    .queue-radar-kicker { margin: 0 0 3px; color: var(--red); font-size: 10px; font-weight: 850; letter-spacing: .14em; text-transform: uppercase; }
+    .queue-radar-head h3 { margin: 0; font-family: var(--serif); font-size: 23px; line-height: 1.2; }
+    .queue-radar-location { margin: 4px 0 0; color: var(--ink-soft); font-size: 12px; }
+    .queue-source-badge { flex: 0 0 auto; padding: 5px 8px; border: 1px solid #b9d5c9; border-radius: 999px; background: var(--white); color: var(--moss-2); font-size: 10px; font-weight: 800; white-space: nowrap; }
+    .queue-radar-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(190px, .9fr); gap: 14px; padding: 15px 17px 12px; }
+    .queue-status-block { min-width: 0; }
+    .queue-status-label, .queue-control label { display: block; margin-bottom: 5px; color: var(--muted); font-size: 11px; font-weight: 800; }
+    .queue-status-value { display: inline-flex; align-items: center; gap: 7px; min-height: 34px; padding: 5px 10px; border-radius: 999px; background: #eef3ef; color: var(--ink-soft); font-size: 17px; font-weight: 850; line-height: 1.2; }
+    .queue-status-value::before { content: ""; width: 8px; height: 8px; flex: 0 0 auto; border-radius: 50%; background: var(--muted); }
+    .queue-status-value[data-state="available"] { background: #e4f1e8; color: #236048; }
+    .queue-status-value[data-state="available"]::before { background: #2f8a5e; }
+    .queue-status-value[data-state="waiting"] { background: var(--sun-soft); color: #8a6505; }
+    .queue-status-value[data-state="waiting"]::before { background: var(--sun); }
+    .queue-status-value[data-state="paused"], .queue-status-value[data-state="closed"] { background: #fff0ea; color: var(--red-dark); }
+    .queue-status-value[data-state="paused"]::before, .queue-status-value[data-state="closed"]::before { background: var(--red); }
+    .queue-updated { display: block; margin-top: 7px; color: var(--muted); font-size: 11px; font-variant-numeric: tabular-nums; }
+    .queue-control select { width: 100%; min-height: 40px; padding: 7px 9px; border: 1px solid var(--line); border-radius: 7px; background: var(--paper); color: var(--ink); font: inherit; font-size: 13px; }
+    .queue-control select:focus { border-color: var(--moss-2); outline: 2px solid rgba(42,98,85,.18); outline-offset: 1px; }
+    .queue-radar-actions { display: flex; flex-wrap: wrap; gap: 8px; padding: 0 17px 13px; }
+    .queue-radar-actions .primary-button, .queue-radar-actions .text-button { min-height: 38px; }
+    .queue-radar-actions .primary-button { border: 0; }
+    .queue-radar-feedback { min-height: 18px; margin: 0 17px 10px; color: var(--moss-2); font-size: 11px; line-height: 1.5; }
+    .queue-radar-feedback:empty { min-height: 0; margin-bottom: 0; }
+    .queue-radar-note { margin: 0; padding: 10px 17px 13px; border-top: 1px solid var(--line); color: var(--muted); font-size: 11px; line-height: 1.62; }
+    .queue-radar-note strong { color: var(--ink-soft); }
+
+    .floor-toolbar { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 12px; }
+    .shop-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .shop-card { padding: 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--white); }
+    .shop-card[data-floor="b1"] { border-top: 3px solid var(--sun); }
+    .shop-card[data-floor="1f"] { border-top: 3px solid var(--red); }
+    .shop-card[data-floor="upper"] { border-top: 3px solid var(--moss-2); }
+    .shop-floor { color: var(--red); font-size: 11px; font-weight: 850; letter-spacing: .08em; }
+    .shop-card[data-floor="b1"] .shop-floor { color: #a07108; }
+    .shop-card h3 { margin: 4px 0 5px; font-size: 16px; }
+    .shop-card p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.62; }
+    .floor-photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 12px; }
+    .floor-photo { margin: 0; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: var(--paper-deep); }
+    .floor-photo summary { cursor: pointer; padding: 10px 12px; color: var(--moss-2); font-size: 12px; font-weight: 800; }
+    .floor-photo img { width: 100%; display: block; max-height: 410px; object-fit: cover; object-position: top; }
+
+    .movie-anchor {
+      display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 14px; padding: 18px;
+      border-radius: 12px; background: var(--red); color: var(--white); margin-bottom: 12px;
+    }
+    .movie-anchor .movie-time { font-size: 45px; font-weight: 850; line-height: 1; font-variant-numeric: tabular-nums; }
+    .movie-anchor h3 { margin: 8px 0 0; font-size: 15px; }
+    .movie-anchor p { margin: 5px 0 0; color: rgba(255,255,255,.82); font-size: 12px; }
+    .movie-price { color: var(--sun-soft); font-size: 20px; font-weight: 850; white-space: nowrap; }
+    .cinema-controls { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin: 10px 0; }
+    .cinema-controls label { display: inline-flex; align-items: center; gap: 7px; color: var(--muted); font-size: 12px; }
+    .cinema-controls input { accent-color: var(--moss-2); width: 16px; height: 16px; }
+    .sort-select { min-height: 34px; padding: 6px 9px; border: 1px solid var(--line); border-radius: 7px; background: var(--white); color: var(--ink); font-size: 12px; }
+    .cinema-list { display: grid; gap: 9px; }
+    .cinema-row {
+      display: grid; grid-template-columns: 65px minmax(0, 1fr) 95px 82px auto; gap: 10px; align-items: center;
+      padding: 12px; border: 1px solid var(--line); border-radius: 9px; background: var(--white);
+    }
+    .cinema-row.recommended { background: var(--mint); border-color: #b9d5c9; }
+    .cinema-row.is-hidden { display: none; }
+    .show-time { color: var(--moss-2); font-size: 18px; font-weight: 850; font-variant-numeric: tabular-nums; }
+    .cinema-name { font-size: 13px; font-weight: 800; line-height: 1.4; }
+    .cinema-hall, .cinema-distance { color: var(--muted); font-size: 11px; line-height: 1.45; }
+    .cinema-price { color: var(--red-dark); font-size: 15px; font-weight: 850; }
+    .cinema-price.unverified { color: var(--muted); font-size: 12px; font-weight: 700; }
+    .cinema-actions { display: flex; gap: 5px; flex-wrap: wrap; }
+    .cinema-actions a { min-height: 30px; padding: 5px 7px; border: 1px solid var(--line); border-radius: 6px; color: var(--moss-2); font-size: 11px; font-weight: 800; text-decoration: none; white-space: nowrap; }
+    .cinema-actions a:hover { background: var(--mint); }
+    .data-note { margin: 10px 0 0; color: var(--muted); font-size: 11px; line-height: 1.55; }
+
+    .backup-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    details.backup-item { border: 1px solid var(--line); border-radius: 10px; background: var(--white); }
+    details.backup-item summary { padding: 13px 14px; cursor: pointer; font-size: 14px; font-weight: 800; list-style: none; }
+    details.backup-item summary::-webkit-details-marker { display: none; }
+    details.backup-item summary::after { content: "+"; float: right; color: var(--red); font-size: 18px; line-height: 1; }
+    details.backup-item[open] summary::after { content: "−"; }
+    details.backup-item p { padding: 0 14px 14px; margin: 0; color: var(--muted); font-size: 12px; line-height: 1.7; }
+    .checklist { padding: 16px; margin-top: 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--white); }
+    .checklist h3 { margin-bottom: 9px; font-size: 17px; }
+    .check-item { display: flex; align-items: flex-start; gap: 10px; padding: 8px 0; color: var(--ink-soft); font-size: 13px; }
+    .check-item input { flex: 0 0 auto; width: 18px; height: 18px; margin-top: 1px; accent-color: var(--moss-2); }
+    .check-item.done { color: var(--muted); text-decoration: line-through; }
+    .progress-track { height: 5px; margin-top: 4px; overflow: hidden; border-radius: 99px; background: var(--line); }
+    .progress-track span { display: block; height: 100%; width: 0; border-radius: inherit; background: var(--moss-2); transition: width .2s ease; }
+
+    .sources { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+    .source-link { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 53px; padding: 11px 12px; border: 1px solid var(--line); border-radius: 9px; background: var(--white); text-decoration: none; }
+    .source-link:hover { border-color: var(--moss-2); background: var(--mint); }
+    .source-label { font-size: 12px; line-height: 1.45; }
+    .source-type { flex: 0 0 auto; color: var(--muted); font-size: 10px; }
+    .footer { max-width: var(--max); margin: 0 auto; padding: 18px 28px 34px; color: var(--muted); font-size: 11px; line-height: 1.65; }
+    .footer-rule { height: 1px; margin-bottom: 14px; background: var(--line); }
+
+    .mobile-nav { display: none; }
+    @media (max-width: 1080px) {
+      .workspace { grid-template-columns: minmax(0, 1fr) minmax(350px, .85fr); gap: 16px; }
+      .header-inner, .page, .footer { padding-left: 20px; padding-right: 20px; }
+      .hero-content { padding-left: 36px; }
+      .cinema-row { grid-template-columns: 60px minmax(0, 1fr) 80px 65px; }
+      .cinema-actions { grid-column: 2 / -1; }
+      .departure-form { grid-template-columns: minmax(200px, 1.4fr) minmax(130px, .8fr) minmax(210px, 1.1fr); }
+      .departure-actions { grid-column: 1 / -1; }
+    }
+    @media (max-width: 780px) {
+      html { scroll-padding-top: 70px; }
+      body { padding-bottom: 68px; }
+      .site-header { height: 58px; }
+      .header-inner { padding: 0 14px; }
+      .main-nav { display: none; }
+      .header-actions .icon-button { padding: 6px 9px; font-size: 12px; }
+      .brand-text { font-size: 11px; }
+      .page { padding: 0 14px 30px; }
+      .hero { min-height: 510px; margin: 12px 0; border-radius: 13px; align-items: flex-end; }
+      .hero-content { padding: 28px 22px 25px; }
+      .hero h1 { font-size: clamp(34px, 11vw, 53px); }
+      .hero-lede { font-size: 14px; }
+      .hero-note { display: none; }
+      .status-strip { align-items: flex-start; flex-direction: column; gap: 5px; }
+      .departure-planner { padding: 15px 13px; }
+      .departure-planner-head { display: block; }
+      .departure-planner-head p { margin-top: 5px; }
+      .departure-form { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+      .departure-field:first-child { grid-column: 1 / -1; }
+      .departure-result { grid-column: 1 / -1; }
+      .departure-actions { grid-column: 1 / -1; }
+      .departure-actions > * { flex: 1; justify-content: center; text-align: center; }
+      .quick-grid { grid-template-columns: 1fr; gap: 8px; margin: 12px 0 22px; }
+      .quick-card { min-height: 78px; padding: 12px 14px; }
+      .quick-value { font-size: 16px; }
+      .workspace { display: flex; flex-direction: column; gap: 24px; }
+      .map-column { order: -1; position: static; width: 100%; }
+      .section { scroll-margin-top: 70px; margin-bottom: 25px; }
+      .section-heading { display: block; }
+      .section-heading h2 { font-size: 29px; }
+      .section-heading p { margin-top: 5px; text-align: left; }
+      .timeline-wrap { padding-left: 22px; }
+      .timeline-wrap::before { left: 5px; }
+      .timeline-card::before { left: -21px; }
+      .timeline-time { min-width: 74px; font-size: 16px; }
+      .timeline-title { font-size: 16px; }
+      .timeline-detail { font-size: 12px; }
+      .photo-grid, .floor-photos, .shop-grid, .backup-grid, .sources { grid-template-columns: 1fr; }
+      .queue-radar-head { align-items: flex-start; padding: 14px; }
+      .queue-radar-head h3 { font-size: 21px; }
+      .queue-source-badge { white-space: normal; text-align: center; }
+      .queue-radar-body { grid-template-columns: 1fr; padding: 14px; }
+      .queue-radar-actions { padding: 0 14px 12px; }
+      .queue-radar-actions > * { flex: 1; justify-content: center; text-align: center; }
+      .queue-radar-feedback { margin-left: 14px; margin-right: 14px; }
+      .queue-radar-note { padding-left: 14px; padding-right: 14px; }
+      .map-title-row { align-items: flex-start; }
+      .map-card h2 { font-size: 25px; }
+      .map-canvas { margin: 10px; }
+      .map-canvas svg { min-height: 235px; }
+      .movie-anchor { grid-template-columns: 1fr auto; padding: 15px; }
+      .movie-anchor .movie-time { font-size: 37px; }
+      .movie-anchor h3 { font-size: 14px; }
+      .cinema-row { grid-template-columns: 67px minmax(0, 1fr); gap: 7px 10px; }
+      .cinema-distance, .cinema-price { grid-column: 2; }
+      .cinema-price { grid-row: 2; justify-self: start; }
+      .cinema-distance { grid-row: 2; justify-self: end; text-align: right; }
+      .cinema-actions { grid-column: 1 / -1; }
+      .cinema-actions a { flex: 1; text-align: center; }
+      .mobile-nav {
+        position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; display: grid; grid-template-columns: repeat(5, 1fr);
+        padding: 7px 8px calc(7px + env(safe-area-inset-bottom)); border-top: 1px solid var(--line); background: rgba(251,250,246,.96); backdrop-filter: blur(14px);
+      }
+      .mobile-nav a { padding: 4px 2px; color: var(--muted); text-align: center; text-decoration: none; font-size: 10px; line-height: 1.3; }
+      .mobile-nav a span { display: block; margin-bottom: 2px; color: var(--moss-2); font-size: 16px; }
+      .mobile-nav a[aria-current="true"] { color: var(--moss); font-weight: 800; }
+      .footer { padding: 15px 14px 24px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+    }
+    @media print {
+      .site-header, .header-actions, .map-tools, .mobile-nav, .hero-actions, .card-actions, .cinema-actions, .status-strip a { display: none !important; }
+      body, .page { background: #fff; }
+      .page { max-width: none; padding: 0; }
+      .hero { min-height: 280px; box-shadow: none; }
+      .workspace { display: block; }
+      .map-column { position: static; margin-top: 24px; }
+      .map-card { box-shadow: none; }
+      .section, .timeline-card, .info-panel, .shop-card, .cinema-row { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#timeline">跳到行程</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="回到攻略首页">
+        <span class="brand-mark">8/29</span><span class="brand-text">DAY NOTE · BEIJING</span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="#timeline" data-nav="timeline">行程</a>
+        <a href="#map" data-nav="map">地图</a>
+        <a href="#eat" data-nav="eat">逛吃</a>
+        <a href="#movie" data-nav="movie">电影</a>
+        <a href="#sources" data-nav="sources">来源</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button" type="button" id="share-page" title="分享这份攻略">分享 ↗</button>
+        <a class="icon-button" href="assets/beijing-chaoyang-day-trip-public.pdf" download title="下载去敏公开版 PDF">PDF ↓</a>
+        <button class="icon-button" type="button" id="print-page" title="打印或保存为 PDF">打印</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page" id="top">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-content">
+        <p class="eyebrow">SATURDAY / CITY DATE</p>
+        <h1 id="page-title">8/29 朝阳大悦城<br>一日约会</h1>
+        <p class="hero-lede">从 09:30 出发，在青年路会合。先用一顿烤鱼打开下午，再去星河湾生态公园散步，留足时间逛店，最后在 8 层看《欢迎来龙餐馆》。</p>
+        <div class="meta-row" aria-label="行程摘要">
+          <span class="meta-pill">周六 · 北京</span><span class="meta-pill">两人</span><span class="meta-pill">轻松节奏</span><span class="meta-pill">室内外可切换</span>
+        </div>
+        <div class="hero-actions">
+          <a class="primary-button" href="#timeline">开始行程 →</a>
+          <a class="secondary-button" href="#map">看路线 ⌖</a>
+        </div>
+      </div>
+      <p class="hero-note">关键锚点<br><strong>11:00 前取号 · 19:05 电影</strong></p>
+    </section>
+
+    <div class="status-strip" role="status" aria-live="polite">
+      <span class="status-live"><span class="status-dot" aria-hidden="true"></span><span id="load-status">公开分享版 · 已加载</span></span>
+      <span>信息核验：2026.08.28 · 场次、余票、排队和天气请当天复核</span>
+      <a href="https://map.baidu.com/search/%E6%9C%9D%E9%98%B3%E5%A4%A7%E6%82%A6%E5%9F%8E" target="_blank" rel="noopener noreferrer">打开百度地图 ↗</a>
+    </div>
+
+    <section class="departure-planner" id="origin-estimator" aria-labelledby="departure-title">
+      <div class="departure-planner-head">
+        <div><p class="section-kicker">PRIVATE START / LOCAL ONLY</p><h2 id="departure-title">从哪里出发，由你自己填写</h2></div>
+        <p>集合点：青年路站 B 口 · 高德实时路线</p>
+      </div>
+      <form class="departure-form" id="departure-form">
+        <div class="departure-field">
+          <label for="departure-origin">出发地（本页不保存）</label>
+          <input id="departure-origin" name="departure-origin" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="例如：某个地铁站或商圈" maxlength="80">
+        </div>
+        <div class="departure-field">
+          <label for="departure-mode">出行方式</label>
+          <select id="departure-mode" name="departure-mode">
+            <option value="transit">地铁 / 公交</option>
+            <option value="car">驾车</option>
+            <option value="ride">骑行</option>
+            <option value="walk">步行</option>
+          </select>
+        </div>
+        <div class="departure-result" id="departure-result" aria-live="polite">
+          <small>出发地：<a class="departure-origin-line" id="departure-origin-output" href="https://uri.amap.com/search?keyword=%E9%9D%92%E5%B9%B4%E8%B7%AF%E7%AB%99B%E5%8F%A3&amp;city=%E5%8C%97%E4%BA%AC&amp;callnative=0" target="_blank" rel="noopener noreferrer">尚未填写</a></small>
+          <strong id="departure-time">等待定位</strong>
+        </div>
+        <div class="departure-actions">
+          <button class="primary-button" type="submit">定位并查路线</button>
+          <a class="text-button" id="departure-amap-origin" href="https://uri.amap.com/search?keyword=%E9%9D%92%E5%B9%B4%E8%B7%AF%E7%AB%99B%E5%8F%A3&amp;city=%E5%8C%97%E4%BA%AC&amp;callnative=0" target="_blank" rel="noopener noreferrer">查看出发地 ↗</a>
+          <a class="text-button" id="departure-amap-route" href="https://uri.amap.com/search?keyword=%E5%87%BA%E5%8F%91%E5%9C%B0%20%E5%88%B0%20%E9%9D%92%E5%B9%B4%E8%B7%AF%E7%AB%99B%E5%8F%A3&amp;city=%E5%8C%97%E4%BA%AC&amp;callnative=0" target="_blank" rel="noopener noreferrer">打开高德实时路线 ↗</a>
+        </div>
+      </form>
+      <p class="departure-privacy"><strong>隐私提示：</strong>点击“定位并查路线”后，输入的地点会发送到公开地理编码服务以获取坐标；本站不保存出发地、不写入本站网址。坐标只用于生成高德路线页，具体时间、换乘和实时路况以高德显示为准。</p>
+      <p class="departure-feedback" id="departure-feedback" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="quick-grid" aria-label="三个关键节点">
+      <article class="quick-card"><div class="quick-label">集合</div><div class="quick-value">青年路站 B 口</div><div class="quick-detail">约 10:50–11:00 · 一起步行到商场</div></article>
+      <article class="quick-card"><div class="quick-label">午餐</div><div class="quick-value">7F 烤匠麻辣烤鱼</div><div class="quick-detail">建议 11:00 前取号 · 等位动态决策</div></article>
+      <article class="quick-card"><div class="quick-label">电影</div><div class="quick-value">19:05 · 金逸影城</div><div class="quick-detail">8F · 5 号厅 · 猫眼实时约 66 元</div></article>
+    </section>
+
+    <div class="workspace">
+      <div class="content-column">
+        <section class="section" id="timeline" aria-labelledby="timeline-title">
+          <div class="section-heading"><div><p class="section-kicker">01 / DAY FLOW</p><h2 id="timeline-title">按这个顺序走</h2></div><p>点开每一站，地图会跟着移动。勾选完成状态会保存在本机。</p></div>
+          <div class="timeline-wrap" id="timeline-list"></div>
+        </section>
+
+        <section class="section" id="eat" aria-labelledby="eat-title">
+          <div class="section-heading"><div><p class="section-kicker">02 / EAT</p><h2 id="eat-title">先吃烤鱼，再决定节奏</h2></div><p>周末排队是最大变量，把电影时间当硬约束。</p></div>
+          <div class="photo-grid">
+            <figure class="photo"><img src="assets/fish.jpg" alt="烤匠麻辣烤鱼菜品参考" loading="lazy"><figcaption>公开笔记配图 · 菜品参考</figcaption></figure>
+            <figure class="photo"><img src="assets/store.jpg" alt="朝阳大悦城烤匠门店环境" loading="lazy"><figcaption>朝阳大悦城 7 层 · 现场以导视为准</figcaption></figure>
+          </div>
+          <div class="info-panel">
+            <h3>点单与口碑</h3>
+            <ul><li>高频推荐：江团、蒜香锅底、包浆豆腐；花椒冰激凌可作为收尾。</li><li>桌面偏小、环境可能偏吵，把完整聊天留给公园或 9 层书店。</li><li>鱼上桌可能还需等待约 30 分钟，取号后再决定是否坚持。</li></ul>
+            <div class="inline-links"><a class="inline-link" href="https://www.xiaohongshu.com/explore/6a7d4ac20000000025004dbd?xsec_token=ABNB039CUJUduNsObedAAsvb-h_5vvFh31aNEFCo3GOgw=&xsec_source=pc_search&source=web_explore_feed" target="_blank" rel="noopener noreferrer">小红书：朝阳大悦城逛吃合集 ↗</a><a class="inline-link" href="https://www.xiaohongshu.com/explore/6a7049840000000035015eec?xsec_token=ABurG-Nk-llYZ6JM-dcVrb43EOXz-7t_TVMkQvEj2S5wA=&xsec_source=web_explore_feed" target="_blank" rel="noopener noreferrer">小红书：烤匠测评 ↗</a></div>
+          </div>
+          <div class="info-panel callout warning"><h3>现场决策</h3><p><strong>≤ 60 分钟：</strong>按原计划吃，公园留 45 分钟。<br><strong>60–90 分钟：</strong>公园压缩到 30 分钟。<br><strong>&gt; 90 分钟：</strong>换同层费大厨、寿司郎或巴奴，先保住电影。</p></div>
+          <div class="queue-radar" id="queue-radar" aria-labelledby="queue-radar-title">
+            <div class="queue-radar-head">
+              <div>
+                <p class="queue-radar-kicker">LIVE CHECK / MEITUAN</p>
+                <h3 id="queue-radar-title">烤匠排队雷达</h3>
+                <p class="queue-radar-location">朝阳大悦城 · 7F</p>
+              </div>
+              <span class="queue-source-badge">实时来源：美团</span>
+            </div>
+            <form class="queue-radar-form" id="queue-form" aria-describedby="queue-radar-note">
+              <div class="queue-radar-body">
+                <div class="queue-status-block">
+                  <span class="queue-status-label">当前状态</span>
+                  <strong class="queue-status-value" id="queue-status-value" data-state="unknown">待核实</strong>
+                  <time class="queue-updated" id="queue-updated" datetime="">最后更新：尚未更新</time>
+                </div>
+                <div class="queue-control">
+                  <label for="queue-status-select">我在美团看到的是</label>
+                  <select id="queue-status-select" name="queue-status">
+                    <option value="unknown">待核实</option>
+                    <option value="available">可直接取号</option>
+                    <option value="waiting">排队中</option>
+                    <option value="paused">暂停取号 / 已叫完</option>
+                    <option value="closed">已打烊</option>
+                  </select>
+                </div>
+              </div>
+              <div class="queue-radar-actions">
+                <a class="primary-button" id="queue-meituan-link" href="https://i.meituan.com/s/%E7%83%A4%E5%8C%A0%20%E6%9C%9D%E9%98%B3%E5%A4%A7%E6%82%A6%E5%9F%8E" target="_blank" rel="noopener noreferrer">去美团看实时排队 ↗</a>
+                <button class="text-button" id="queue-save-status" type="submit">更新网页状态</button>
+              </div>
+              <p class="queue-radar-feedback" id="queue-feedback" role="status" aria-live="polite"></p>
+            </form>
+            <p class="queue-radar-note" id="queue-radar-note"><strong>使用说明：</strong>先打开美团，在门店列表中选择“烤匠·朝阳大悦城 7F”，查看实时取号或等位，再回到这里选择状态并更新。这里显示的是最近一次手动确认，时间只保存在当前浏览器；纯静态页面不会自动抓取美团，也不会读取账号、Cookie 或个人信息。美团页面可能要求登录、定位或在其页面内操作。</p>
+          </div>
+        </section>
+
+        <section class="section" id="shop" aria-labelledby="shop-title">
+          <div class="section-heading"><div><p class="section-kicker">03 / SHOP</p><h2 id="shop-title">下午逛街，按楼层走</h2></div><p>店号来自公开楼层导览，店铺可能调整，现场以导视为准。</p></div>
+          <div class="floor-toolbar" role="group" aria-label="楼层筛选"><button class="filter-button" data-floor-filter="all" aria-pressed="true">全部</button><button class="filter-button" data-floor-filter="1f" aria-pressed="false">1F 服装饰品</button><button class="filter-button" data-floor-filter="b1" aria-pressed="false">B1 平价潮玩</button><button class="filter-button" data-floor-filter="upper" aria-pressed="false">2–9F 餐饮电影</button></div>
+          <div class="shop-grid" id="shop-list">
+            <article class="shop-card" data-floor="1f"><div class="shop-floor">1F · 服装</div><h3>ZARA · COS · Massimo Dutti</h3><p>日常和设计师品牌，店号 1F-01A / 1F-52 / 1F-02A。</p></article>
+            <article class="shop-card" data-floor="1f"><div class="shop-floor">1F · 饰品</div><h3>APM Monaco · Swarovski · 野兽派</h3><p>店号 1F-23 / 1F-28 / 1F-29E，适合慢慢看小物。</p></article>
+            <article class="shop-card" data-floor="b1"><div class="shop-floor">B1 · 平价/生活</div><h3>OCE · KKV · MUJI</h3><p>折扣、家居、香氛和补给；OCE B1-CS-04A，KKV B1-CS-01B。</p></article>
+            <article class="shop-card" data-floor="b1"><div class="shop-floor">B1 · 潮玩</div><h3>POP MART · TOP TOY · Photoism</h3><p>适合拍照和随手逛，店号 B1-12/13、B1-DG-02/04、B1-06。</p></article>
+            <article class="shop-card" data-floor="upper"><div class="shop-floor">7F · 餐饮</div><h3>烤匠 · 费大厨 · 寿司郎 · 巴奴</h3><p>先取号，再根据等待时间决定是否换店。</p></article>
+            <article class="shop-card" data-floor="upper"><div class="shop-floor">8–9F · 收尾</div><h3>金逸影城 · 中信书店</h3><p>8F 看电影；天气闷热或下雨时，9F 书店是室内 Plan B。</p></article>
+          </div>
+          <div class="floor-photos">
+            <details class="floor-photo"><summary>查看 1F 官方楼层图</summary><img src="assets/floor-1.webp" alt="朝阳大悦城 1F 楼层导览图" loading="lazy"></details>
+            <details class="floor-photo"><summary>查看 B1 官方楼层图</summary><img src="assets/floor-b1.webp" alt="朝阳大悦城 B1 楼层导览图" loading="lazy"></details>
+          </div>
+          <div class="info-panel" style="margin-top:12px"><p style="margin:0">逛法建议：先在 1F 处理服装和饰品，再下 B1 看 OCE、KKV、潮玩与补给；两个人购物节奏不同，就约定每 45 分钟在中庭或电梯厅碰头。</p><div class="inline-links"><a class="inline-link" href="https://www.xiaohongshu.com/explore/6a8959c800000000280244ea?xsec_token=AB901V9gSbNFg2sPHvKaoQL-6GGm7IfU8Ag8ZX76_X-50=&xsec_source=" target="_blank" rel="noopener noreferrer">小红书：近期逛大悦城 ↗</a><a class="inline-link" href="https://www.xiaohongshu.com/explore/6791ee1b0000000018013ebd?xsec_token=ABSOk692WNzqVj7CySAahnllAZmdoCgvFa9RdRMPsOtaU=&xsec_source=pc_search" target="_blank" rel="noopener noreferrer">官方楼层导览原帖 ↗</a></div></div>
+        </section>
+
+        <section class="section" id="park" aria-labelledby="park-title">
+          <div class="section-heading"><div><p class="section-kicker">04 / OUTDOOR</p><h2 id="park-title">星河湾生态公园</h2></div><p>从大悦城步行约 10–12 分钟，免费、无需预约的公开攻略线索。</p></div>
+          <div class="photo-grid"><figure class="photo"><img src="assets/star-river-park.jpg" alt="星河湾生态公园湖区" loading="lazy"><figcaption>湖区 · 适合饭后慢走和拍照</figcaption></figure><figure class="photo"><img src="assets/park-lawn.jpg" alt="星河湾生态公园草坪树荫" loading="lazy"><figcaption>草坪与树荫 · 可坐下休息</figcaption></figure></div>
+          <div class="info-panel"><h3>45–60 分钟散步路线</h3><ul><li>沿朝阳北路方向步行到公园东门一带。</li><li>先在树荫或草坪边坐 10 分钟，不急着快走。</li><li>沿湖面走一段看荷花和绿地，人多就绕外圈。</li><li>最晚 15:15 左右回商场，给逛店和电影留缓冲。</li></ul><div class="inline-links"><a class="inline-link" href="https://www.xiaohongshu.com/explore/6a3a951a000000000f004142?xsec_token=AB_m5eIxABIMaLXloI7YsuREegjORSaDlpPwmdX-e15O0=&xsec_source=pc_search" target="_blank" rel="noopener noreferrer">小红书：逛遍北京公园 No.16 ↗</a><a class="inline-link" href="https://map.baidu.com/search/%E6%98%9F%E6%B2%B3%E6%B9%BE%E7%94%9F%E6%80%81%E5%85%AC%E5%9B%AD" target="_blank" rel="noopener noreferrer">导航到公园 ↗</a></div></div>
+          <div class="info-panel callout"><h3>天气切换</h3><p>短时降雨或闷热时把公园压缩到 30 分钟；雷雨时直接取消户外，改走 9F 中信书店和商场室内动线。开放时间以现场公示为准。</p></div>
+        </section>
+
+        <section class="section" id="movie" aria-labelledby="movie-title">
+          <div class="section-heading"><div><p class="section-kicker">05 / MOVIE</p><h2 id="movie-title">把晚上锁在 19:05</h2></div><p>下方按时间、距离和价格比较附近影院。</p></div>
+          <div class="movie-anchor"><div><div class="movie-time">19:05</div><h3>《欢迎来龙餐馆》 · 金逸影城 8F</h3><p>5 号厅 · 预计 21:25 出厅 · 片长约 140 分钟</p></div><div class="movie-price">66 元</div></div>
+          <div class="info-panel"><p style="margin:0;color:var(--ink-soft)">18:00 左右结束购物或轻食，18:35 前回到 8 层。不要把最后一件衣服试穿拖到检票前。场次、余票和价格以猫眼当天页面为准。</p></div>
+          <div class="cinema-controls"><label><input type="checkbox" id="evening-only" checked> 只看 18:00–19:59</label><label for="sort-cinema">排序 <select class="sort-select" id="sort-cinema"><option value="time">按时间</option><option value="price">按价格</option><option value="distance">按距离</option></select></label></div>
+          <div class="cinema-list" id="cinema-list"></div>
+          <p class="data-note">距离为从朝阳大悦城出发的步行近似；“未检出”不等于停业，可能是排片未开放或页面限制。票价与营业状态请当天再次确认。</p>
+        </section>
+
+        <section class="section" id="backup" aria-labelledby="backup-title">
+          <div class="section-heading"><div><p class="section-kicker">06 / BACKUP</p><h2 id="backup-title">给不确定性留退路</h2></div><p>点击情境卡展开备用动作，清单勾选会保留在本机。</p></div>
+          <div class="backup-grid"><details class="backup-item" open><summary>烤匠排队超过 90 分钟</summary><p>直接换 7 层费大厨、寿司郎或巴奴，先保证电影和下午散步。</p></details><details class="backup-item"><summary>午后下雨或雷雨</summary><p>取消公园，改 9F 中信书店 + 2–4F 购物；雨停后再决定是否下楼。</p></details><details class="backup-item"><summary>天气闷热</summary><p>公园缩短到 30 分钟，优先走树荫和湖边，不追求完整环线。</p></details><details class="backup-item"><summary>电影临时售罄</summary><p>先看 18:20 或 19:45；都不合适时，用晚餐或书店作为室内收尾。</p></details></div>
+          <div class="checklist"><h3>出发前 5 分钟清单</h3><div class="progress-track" aria-label="清单完成进度"><span id="check-progress"></span></div><div id="checklist-items"></div></div>
+        </section>
+
+        <section class="section" id="sources" aria-labelledby="sources-title">
+          <div class="section-heading"><div><p class="section-kicker">07 / SOURCES</p><h2 id="sources-title">公开来源与核验入口</h2></div><p>所有外链在新标签页打开；小红书内容属于公开笔记参考。</p></div>
+          <div class="sources" id="sources-list"></div>
+          <div class="info-panel callout warning" style="margin-top:12px"><p style="margin:0">本页是静态分享版，不收集登录信息，也不要求权限。小红书图片、营业状态、排队、场次、天气都可能变化；出发前请再次核验。</p></div>
+        </section>
+      </div>
+
+      <aside class="map-column" id="map" aria-labelledby="map-title">
+        <div class="map-card">
+          <div class="map-card-head"><div class="map-title-row"><div><h2 id="map-title">路线关系</h2><p class="map-subtitle">青年路 → 朝阳大悦城 → 星河湾公园</p></div><button class="filter-button" id="recenter" type="button">重置视野</button></div><div class="map-tools" role="group" aria-label="地图筛选"><button class="filter-button" data-map-filter="all" aria-pressed="true">全部</button><button class="filter-button" data-map-filter="itinerary" aria-pressed="false">主线</button><button class="filter-button" data-map-filter="backup" aria-pressed="false">备用线</button></div></div>
+          <div class="map-canvas" id="map-canvas">
+            <svg viewBox="0 0 600 360" role="img" aria-label="朝阳大悦城一日行程路线示意图">
+              <g aria-hidden="true"><path class="map-road" d="M-20 90 C130 105 175 74 295 110 S470 105 620 55"></path><path class="map-road" d="M30 330 C110 255 175 275 250 210 S420 180 620 245"></path><path class="map-road small" d="M75 0 C90 100 75 190 118 380"></path><path class="map-road small" d="M430 -20 C405 77 445 153 420 380"></path><path class="map-road small" d="M-10 205 C130 185 240 197 350 165 S505 160 615 175"></path><g class="map-grid"><path d="M0 35H600M0 145H600M0 260H600M150 0V360M300 0V360M520 0V360"></path></g></g>
+              <path class="map-route main" data-route="main" d="M145 95 C198 120 215 140 280 170 S310 202 340 228 S380 252 428 277"></path>
+              <path class="map-route backup" data-route="backup" d="M340 228 C374 205 411 193 477 185"></path>
+              <g class="map-marker important" data-map-id="meet" tabindex="0" role="button" aria-label="青年路站 B口集合" transform="translate(145 95)"><circle class="outer" r="13"></circle><circle class="inner" r="5"></circle></g>
+              <g class="map-marker important" data-map-id="mall" tabindex="0" role="button" aria-label="朝阳大悦城" transform="translate(340 228)"><circle class="outer" r="13"></circle><circle class="inner" r="5"></circle></g>
+              <g class="map-marker" data-map-id="park" tabindex="0" role="button" aria-label="星河湾生态公园" transform="translate(428 277)"><circle class="outer" r="13"></circle><circle class="inner" r="5"></circle></g>
+              <g class="map-marker" data-map-id="cinema" tabindex="0" role="button" aria-label="金逸影城 8F" transform="translate(380 252)"><circle class="outer" r="10"></circle><circle class="inner" r="4"></circle></g>
+              <g class="map-marker hidden" data-map-id="backup-cinema" tabindex="0" role="button" aria-label="魔影国际影城达美中心店" transform="translate(477 185)"><circle class="outer" r="10"></circle><circle class="inner" r="4"></circle></g>
+              <text class="map-label" x="112" y="67">青年路 B口</text><text class="map-label" x="310" y="267">朝阳大悦城</text><text class="map-label" x="413" y="310">星河湾生态公园</text><text class="map-small-label" x="358" y="238">8F 电影</text><text class="map-small-label" x="466" y="169">达美中心</text>
+            </svg>
+          </div>
+          <div class="map-info" id="map-info"><div class="map-info-kicker" id="map-info-kicker">当前锚点</div><h3 id="map-info-title">青年路站 B 口集合</h3><p id="map-info-desc">10:50–11:00 集合，再步行约 10–15 分钟到朝阳大悦城。</p><div class="map-info-actions"><a class="text-button" id="map-route-link" href="https://map.baidu.com/search/%E9%9D%92%E5%B9%B4%E8%B7%AF%E7%AB%99" target="_blank" rel="noopener noreferrer">打开导航 ↗</a><button class="text-button" id="map-timeline-link" type="button">回到行程</button></div></div>
+          <div class="map-legend"><span class="legend-item"><i class="legend-line"></i>主线</span><span class="legend-item"><i class="legend-line backup"></i>备用影院</span><span class="legend-item">距离为步行近似</span></div>
+          <div class="map-foot">示意图用于理解相对关系；需要实时路线时，点击“打开导航”跳转地图服务。页面不依赖地图 API 密钥。</div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="footer"><div class="footer-rule"></div><p>北京 · 2026.08.29 · 去敏公开分享静态页。出发地由访客自行填写，仅在本机短暂显示；图片来自公开笔记，仅作攻略参考；商场店铺、电影排片和价格以当天现场及官方平台为准。</p></footer>
+  <nav class="mobile-nav" aria-label="移动端导航"><a href="#timeline" data-nav="timeline"><span aria-hidden="true">◷</span>行程</a><a href="#map" data-nav="map"><span aria-hidden="true">⌖</span>地图</a><a href="#eat" data-nav="eat"><span aria-hidden="true">食</span>逛吃</a><a href="#movie" data-nav="movie"><span aria-hidden="true">影</span>电影</a><a href="#sources" data-nav="sources"><span aria-hidden="true">↗</span>来源</a></nav>
+
+  <script>
+    "use strict";
+    const timelineData = [
+      { id: "depart", time: "09:30", title: "各自出发", detail: "从你填写的出发地前往青年路站，建议预留 60–90 分钟；住宅步行、候车和出站另计。页面不会展示或保存任何人的真实住址。", tags: ["出发", "汇合"], mapId: "meet", route: "按页面估时组件确认出发节奏，建议最晚 10:55 到达。", planB: "任一方晚到时，先在青年路站 B 口附近等候，不要直接在商场内分散。" },
+      { id: "meet", time: "10:50–11:00", title: "青年路站 B 口集合", detail: "按页面估时结果安排到站；集合后一起步行约 10–15 分钟去朝阳大悦城。", tags: ["集合点", "步行"], mapId: "meet", route: "出站后沿朝阳北路方向走，认准商场主入口。", planB: "若 B 口人多，改约商场 1F 主入口，双方只保留一个集合点。" },
+      { id: "queue", time: "11:00", title: "7F 烤匠取号", detail: "周末公开攻略约 10:30 开餐，建议先取号；等位时可在同层看费大厨、寿司郎、巴奴。", tags: ["关键锚点", "取号"], mapId: "mall", route: "进商场后直达 7F，先看取号屏和预计等待。", planB: "排队超过 90 分钟，直接换同层餐厅，先保证下午和电影。" },
+      { id: "lunch", time: "12:00", title: "午餐：烤匠麻辣烤鱼", detail: "优先考虑江团、蒜香锅底、包浆豆腐；鱼上桌可能还需等待约 30 分钟。", tags: ["午餐", "烤鱼"], mapId: "mall", route: "入座后先确认出菜时间，别把电影票时间交给排队。", planB: "若预计 13:30 后才入座，公园缩短为 30 分钟。" },
+      { id: "park", time: "14:15", title: "星河湾生态公园", detail: "从朝阳大悦城步行约 10–12 分钟；草坪、湖区和树荫适合聊天拍照。", tags: ["饭后", "户外"], mapId: "park", route: "沿朝阳北路方向步行，从东门一带进入，走一小圈即可。", planB: "闷热时压缩到 30 分钟；雷雨时取消户外，改走 9F 中信书店。" },
+      { id: "shop", time: "15:15", title: "回朝阳大悦城逛街", detail: "1F 看衣服和饰品，B1 看 OCE、KKV、潮玩与补给；9F 中信书店可休息。", tags: ["购物", "室内"], mapId: "mall", route: "两个人节奏不同，约定每 45 分钟在中庭或电梯厅碰头。", planB: "下雨时直接延长室内逛街，不必硬走公园路线。" },
+      { id: "pre-movie", time: "18:00", title: "电影前简餐 / 休息", detail: "在 8F 附近解决饮料或轻食，18:35 前回到影城检票动线。", tags: ["缓冲", "检票"], mapId: "cinema", route: "把最后一次洗手间和取票安排在检票前，不再开新店铺。", planB: "若购物超时，跳过简餐，直接上 8F；饮料入场后再买。" },
+      { id: "cinema", time: "19:05", title: "金逸影城看电影", detail: "《欢迎来龙餐馆》，5 号厅；周六猫眼实时约 66 元，片长约 140 分钟，预计 21:25 出厅。", tags: ["电影", "19:05"], mapId: "cinema", route: "朝阳大悦城 8F，商场内约 0 米；提前 30 分钟回到楼层。", planB: "若 19:05 售罄，先看 18:20 或 19:45，再决定晚餐或书店收尾。" }
+    ];
+
+    const cinemaData = [
+      { time: "18:20", name: "金逸影城（朝阳大悦城 IMAX 激光店）", hall: "6号厅杜比全景声 · 可购", distance: 0, distanceText: "0 米 · 商场 8F", price: 66, priceText: "66 元", recommended: false, url: "https://m.maoyan.com/cinema/88?movieId=1462628", nav: "https://map.baidu.com/search/%E6%9C%9D%E9%98%B3%E5%A4%A7%E6%82%A6%E5%9F%8E" },
+      { time: "19:05", name: "金逸影城（朝阳大悦城 IMAX 激光店）", hall: "5号厅 · 可购（推荐）", distance: 0, distanceText: "0 米 · 商场 8F", price: 66, priceText: "66 元", recommended: true, url: "https://m.maoyan.com/cinema/88?movieId=1462628", nav: "https://map.baidu.com/search/%E6%9C%9D%E9%98%B3%E5%A4%A7%E6%82%A6%E5%9F%8E" },
+      { time: "19:20", name: "魔影国际影城（达美中心店）", hall: "1号厅 · 猫眼可购", distance: 1000, distanceText: "约 0.9–1.1 km · 步行 12–16 分钟", price: 47, priceText: "47 元", recommended: false, url: "https://www.maoyan.com/cinema/27451?movieId=1462628", nav: "https://map.baidu.com/search/%E8%BE%BE%E7%BE%8E%E4%B8%AD%E5%BF%83" },
+      { time: "19:45", name: "金逸影城（朝阳大悦城 IMAX 激光店）", hall: "7号 VIP 厅 · 可购", distance: 0, distanceText: "0 米 · 商场 8F", price: 99, priceText: "99 元", recommended: false, url: "https://m.maoyan.com/cinema/88?movieId=1462628", nav: "https://map.baidu.com/search/%E6%9C%9D%E9%98%B3%E5%A4%A7%E6%82%A6%E5%9F%8E" },
+      { time: "—", name: "万荟电影城（十里堡万科店）", hall: "E票当日排片 · 19:10 / 20:10 / 21:40 可查", distance: 1650, distanceText: "约 1.5–1.8 km · 步行 20–25 分钟", price: null, priceText: "约 40.9 元起", recommended: false, url: "https://m.epiaom.com/cinema/arrangeselect.php?cinemaId=18112&movieId=5330&datetime=2026-08-29", nav: "https://map.baidu.com/search/%E4%B8%87%E8%8D%9F%E7%94%B5%E5%BD%B1%E5%9F%8E%E5%8D%81%E9%87%8C%E5%A0%A1", actionLabel: "看当日场次" },
+      { time: "—", name: "观华国际影城（十里堡店）", hall: "E票当日排片 · 18:05 / 19:10 / 20:45 / 21:45 可查", distance: 2050, distanceText: "约 1.8–2.2 km · 步行 25–30 分钟", price: null, priceText: "约 38.9 元起", recommended: false, url: "https://m.epiaom.com/cinema/arrangeselect.php?cinemaId=9693&movieId=5330&datetime=2026-08-29", nav: "https://map.baidu.com/search/%E8%A7%82%E5%8D%8E%E5%9B%BD%E9%99%85%E5%BD%B1%E5%9F%8E%E5%8D%81%E9%87%8C%E5%A0%A1", actionLabel: "看当日场次" }
+    ];
+
+    const sourceData = [
+      ["小红书｜朝阳大悦城逛吃合集", "小红书", "https://www.xiaohongshu.com/explore/6a7d4ac20000000025004dbd?xsec_token=ABNB039CUJUduNsObedAAsvb-h_5vvFh31aNEFCo3GOgw=&xsec_source=pc_search&source=web_explore_feed"],
+      ["小红书｜烤匠测评（排队与菜品）", "小红书", "https://www.xiaohongshu.com/explore/6a7049840000000035015eec?xsec_token=ABurG-Nk-llYZ6JM-dcVrb43EOXz-7t_TVMkQvEj2S5wA=&xsec_source=web_explore_feed"],
+      ["小红书｜逛遍北京公园 No.16 星河湾生态公园", "小红书", "https://www.xiaohongshu.com/explore/6a3a951a000000000f004142?xsec_token=AB_m5eIxABIMaLXloI7YsuREegjORSaDlpPwmdX-e15O0=&xsec_source=pc_search"],
+      ["小红书｜近期逛大悦城（ZARA / UR / CHUU / Lululemon）", "小红书", "https://www.xiaohongshu.com/explore/6a8959c800000000280244ea?xsec_token=AB901V9gSbNFg2sPHvKaoQL-6GGm7IfU8Ag8ZX76_X-50=&xsec_source="],
+      ["小红书｜OCE 特色店分享", "小红书", "https://www.xiaohongshu.com/explore/6a31006c0000000011013ec0?xsec_token=ABJEv9YZvZVwqPNy2Jk2YaMKRocL7gcVbUIrJ31lmMB3E=&xsec_source="],
+      ["小红书｜5 家平价女装店分享", "小红书", "https://www.xiaohongshu.com/explore/6859481600000000220302c0?xsec_token=ABZPE1Uihmgngq5XAlKhf8VvSAZPvaIyj3xNw6EosoQic=&xsec_source=pc_search"],
+      ["小红书｜朝阳大悦城官方楼层导览图", "小红书", "https://www.xiaohongshu.com/explore/6791ee1b0000000018013ebd?xsec_token=ABSOk692WNzqVj7CySAahnllAZmdoCgvFa9RdRMPsOtaU=&xsec_source=pc_search"],
+      ["猫眼｜金逸影城场次页", "猫眼", "https://m.maoyan.com/cinema/88?movieId=1462628"],
+      ["猫眼｜魔影国际影城达美中心店", "猫眼", "https://www.maoyan.com/cinema/27451?movieId=1462628"],
+      ["E票｜万荟电影城十里堡万科店当日排片", "E票", "https://m.epiaom.com/cinema/arrangeselect.php?cinemaId=18112&movieId=5330&datetime=2026-08-29"],
+      ["E票｜观华国际影城十里堡店当日排片", "E票", "https://m.epiaom.com/cinema/arrangeselect.php?cinemaId=9693&movieId=5330&datetime=2026-08-29"],
+      ["美团｜烤匠朝阳大悦城搜索入口", "美团", "https://i.meituan.com/s/%E7%83%A4%E5%8C%A0%20%E6%9C%9D%E9%98%B3%E5%A4%A7%E6%82%A6%E5%9F%8E"],
+      ["百度地图｜朝阳大悦城附近影院", "地图", "https://map.baidu.com/"],
+      ["本攻略 PDF 去敏公开版下载", "PDF", "assets/beijing-chaoyang-day-trip-public.pdf"]
+    ];
+
+    const $ = (selector, root = document) => root.querySelector(selector);
+    const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
+    const safeGet = (key, fallback) => { try { const v = localStorage.getItem(key); return v === null ? fallback : v; } catch { return fallback; } };
+    const safeSet = (key, value) => { try { localStorage.setItem(key, value); } catch {} };
+    const queueStorageKey = "day-note-kaojiang-queue-v1";
+    const queueStates = Object.freeze({
+      unknown: "待核实",
+      available: "可直接取号",
+      waiting: "排队中",
+      paused: "暂停取号 / 已叫完",
+      closed: "已打烊"
+    });
+
+    function mapLink(query) { return "https://map.baidu.com/search/" + encodeURIComponent(query); }
+    function amapSearchLink(query) { return "https://uri.amap.com/search?keyword=" + encodeURIComponent(query) + "&city=" + encodeURIComponent("北京") + "&callnative=0"; }
+    function amapNavigationLink(from, fromName, mode = "transit") {
+      const amapMode = mode === "transit" ? "bus" : mode;
+      if (!from?.lon || !from?.lat) return amapSearchLink(`${fromName || "出发地"} 到 青年路站 B口`);
+      const fromValue = `${from.lon},${from.lat},${fromName || "出发地"}`;
+      const toValue = "116.517510,39.922919,青年路站B口";
+      return "https://uri.amap.com/navigation?from=" + encodeURIComponent(fromValue) + "&to=" + encodeURIComponent(toValue) + "&mode=" + encodeURIComponent(amapMode) + "&policy=0&src=daynote&callnative=0";
+    }
+    function cleanExternalUrl(url, fallbackQuery = "朝阳大悦城") {
+      return /\s/.test(url || "") ? mapLink(fallbackQuery) : url;
+    }
+
+    const photonEndpoint = "https://photon.komoot.io/api/";
+
+    async function estimateDeparture(event) {
+      if (event?.preventDefault) event.preventDefault();
+      const input = $("#departure-origin");
+      const origin = input?.value.trim() || "";
+      const feedback = $("#departure-feedback");
+      if (!origin) {
+        $("#departure-origin-output").textContent = "尚未填写";
+        $("#departure-origin-output").href = amapSearchLink("青年路站 B口");
+        $("#departure-time").textContent = "等待定位";
+        $("#departure-amap-origin").href = amapSearchLink("青年路站 B口");
+        $("#departure-amap-route").href = amapSearchLink("出发地 到 青年路站 B口");
+        feedback.textContent = "先填写一个地名，再点击“定位并查路线”。";
+        input?.focus();
+        return;
+      }
+      const mode = $("#departure-mode").value;
+      $("#departure-origin-output").textContent = origin;
+      $("#departure-origin-output").href = amapSearchLink(origin);
+      $("#departure-amap-origin").href = amapSearchLink(origin);
+      $("#departure-time").textContent = "正在定位…";
+      feedback.textContent = "正在解析出发地，稍等片刻…";
+      const button = $("#departure-form button[type=submit]");
+      if (button) button.disabled = true;
+      try {
+        const response = await fetch(`${photonEndpoint}?q=${encodeURIComponent(origin + " 北京")}&limit=1`, { headers: { Accept: "application/json" } });
+        if (!response.ok) throw new Error(`geocoder ${response.status}`);
+        const payload = await response.json();
+        const feature = payload?.features?.[0];
+        const coords = feature?.geometry?.coordinates;
+        if (!Array.isArray(coords) || coords.length < 2) throw new Error("no result");
+        const [lon, lat] = coords;
+        const label = feature?.properties?.name || origin;
+        const point = { lon: Number(lon).toFixed(6), lat: Number(lat).toFixed(6) };
+        $("#departure-time").textContent = "已定位 · 打开高德看实时";
+        $("#departure-amap-route").href = amapNavigationLink(point, label, mode);
+        feedback.textContent = "出发地已定位；点击“打开高德实时路线”查看实时耗时、换乘和拥堵。";
+      } catch (error) {
+        $("#departure-time").textContent = "待在高德中解析";
+        $("#departure-amap-route").href = amapSearchLink(`${origin} 到 青年路站 B口`);
+        feedback.textContent = "自动定位暂时不可用，已准备高德搜索入口；打开后可继续输入并查看路线。";
+      } finally {
+        if (button) button.disabled = false;
+      }
+    }
+
+    function formatQueueUpdatedAt(value) {
+      const date = new Date(value);
+      if (!value || Number.isNaN(date.getTime())) return "最后更新：尚未更新";
+      return "最后更新：" + date.toLocaleString("zh-CN", {
+        year: "numeric", month: "2-digit", day: "2-digit",
+        hour: "2-digit", minute: "2-digit", hour12: false
+      });
+    }
+
+    function setQueueDisplay(state = "unknown", updatedAt = "") {
+      const safeState = Object.prototype.hasOwnProperty.call(queueStates, state) ? state : "unknown";
+      const value = $("#queue-status-value");
+      const time = $("#queue-updated");
+      value.textContent = queueStates[safeState];
+      value.dataset.state = safeState;
+      time.textContent = formatQueueUpdatedAt(updatedAt);
+      time.dateTime = updatedAt || "";
+    }
+
+    function restoreQueueStatus() {
+      let saved = {};
+      try { saved = JSON.parse(safeGet(queueStorageKey, "{}")) || {}; } catch { saved = {}; }
+      const state = Object.prototype.hasOwnProperty.call(queueStates, saved.state) ? saved.state : "unknown";
+      $("#queue-status-select").value = state;
+      setQueueDisplay(state, typeof saved.updatedAt === "string" ? saved.updatedAt : "");
+    }
+
+    function saveQueueStatus(event) {
+      event?.preventDefault();
+      const state = $("#queue-status-select").value;
+      const safeState = Object.prototype.hasOwnProperty.call(queueStates, state) ? state : "unknown";
+      const updatedAt = new Date().toISOString();
+      safeSet(queueStorageKey, JSON.stringify({ state: safeState, updatedAt }));
+      setQueueDisplay(safeState, updatedAt);
+      $("#queue-feedback").textContent = `已更新为“${queueStates[safeState]}”，记录仅保存在当前浏览器。`;
+    }
+
+    function renderTimeline() {
+      const list = $("#timeline-list");
+      list.innerHTML = timelineData.map((item, index) => `
+        <article class="timeline-card ${index === 2 || index === 7 ? "important" : ""}" data-id="${item.id}" data-map-id="${item.mapId}" tabindex="0">
+          <div class="timeline-head"><time class="timeline-time">${item.time}</time><h3 class="timeline-title">${item.title}</h3></div>
+          <p class="timeline-detail">${item.detail}</p>
+          <div class="timeline-foot"><div class="tag-row">${item.tags.map((tag, tagIndex) => `<span class="tag ${tagIndex === 0 && (index === 2 || index === 7) ? "red" : ""}">${tag}</span>`).join("")}</div><div class="card-actions"><button class="text-button planb" type="button" data-planb="${item.id}">Plan B</button><button class="text-button complete-button" type="button" data-complete="${item.id}" aria-pressed="false">完成</button></div></div>
+          <div class="planb-panel" data-planb-panel="${item.id}">${item.planB}</div>
+        </article>`).join("");
+      const done = JSON.parse(safeGet("day-note-done", "{}"));
+      $$("[data-complete]").forEach(btn => { if (done[btn.dataset.complete]) markDone(btn, false); });
+    }
+
+    function markDone(button, persist = true) {
+      const id = button.dataset.complete;
+      const card = document.querySelector(`[data-id="${id}"]`);
+      const on = button.getAttribute("aria-pressed") !== "true";
+      button.setAttribute("aria-pressed", String(on));
+      button.textContent = on ? "已完成 ✓" : "完成";
+      card?.classList.toggle("done", on);
+      if (persist) {
+        const done = JSON.parse(safeGet("day-note-done", "{}"));
+        if (on) done[id] = true; else delete done[id];
+        safeSet("day-note-done", JSON.stringify(done));
+      }
+    }
+
+    const mapPlaces = {
+      meet: { kicker: "集合点 · 10:50–11:00", title: "青年路站 B 口", desc: "按你填写的出发地估时到站，集合后步行约 10–15 分钟到商场。", nav: amapSearchLink("青年路站 B口") },
+      mall: { kicker: "核心目的地 · 7F / 8F", title: "朝阳大悦城", desc: "7F 烤匠取号；8F 金逸影城。商场内动线稳定，适合做全天基地。", nav: mapLink("朝阳大悦城") },
+      park: { kicker: "户外 · 14:15", title: "星河湾生态公园", desc: "从朝阳大悦城步行约 10–12 分钟，走草坪和湖区一小圈。", nav: mapLink("星河湾生态公园") },
+      cinema: { kicker: "电影 · 19:05", title: "金逸影城 8F", desc: "5 号厅《欢迎来龙餐馆》，商场内约 0 米；18:35 前回到 8F。", nav: mapLink("朝阳大悦城 金逸影城") },
+      "backup-cinema": { kicker: "备用影院 · 19:20", title: "魔影国际影城（达美中心店）", desc: "约 0.9–1.1 km，步行约 12–16 分钟；换影院要预留入场时间。", nav: mapLink("达美中心") }
+    };
+
+    function setMapPlace(id, fromCard = false) {
+      const place = mapPlaces[id] || mapPlaces.mall;
+      $("#map-info-kicker").textContent = place.kicker;
+      $("#map-info-title").textContent = place.title;
+      $("#map-info-desc").textContent = place.desc;
+      $("#map-route-link").href = place.nav;
+      $$(".map-marker").forEach(marker => marker.classList.toggle("active", marker.dataset.mapId === id));
+      if (fromCard && window.matchMedia("(max-width: 780px)").matches) $("#map").scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    function setMapFilter(filter) {
+      $$("[data-map-filter]").forEach(btn => btn.setAttribute("aria-pressed", String(btn.dataset.mapFilter === filter)));
+      $$(".map-route").forEach(route => route.classList.toggle("hidden", filter === "itinerary" ? route.dataset.route === "backup" : filter === "backup" ? route.dataset.route === "main" : false));
+      $$(".map-marker").forEach(marker => marker.classList.toggle("hidden", filter === "backup" ? !["backup-cinema", "mall"].includes(marker.dataset.mapId) : filter === "itinerary" ? marker.dataset.mapId === "backup-cinema" : false));
+      if (filter === "backup") setMapPlace("backup-cinema");
+    }
+
+    function renderCinemas() {
+      const list = $("#cinema-list");
+      const onlyEvening = $("#evening-only").checked;
+      const sort = $("#sort-cinema").value;
+      const rows = cinemaData.filter(row => !onlyEvening || row.time === "—" || (row.time >= "18:00" && row.time <= "19:59"));
+      rows.sort((a, b) => {
+        if (sort === "price") return (a.price ?? 999) - (b.price ?? 999);
+        if (sort === "distance") return a.distance - b.distance;
+        const timeValue = value => value === "—" ? Number.POSITIVE_INFINITY : Number(value.replace(":", "."));
+        return timeValue(a.time) - timeValue(b.time);
+      });
+      list.innerHTML = rows.map(row => `<article class="cinema-row ${row.recommended ? "recommended" : ""}"><div class="show-time">${row.time}</div><div><div class="cinema-name">${row.name}</div><div class="cinema-hall">${row.hall}</div></div><div class="cinema-distance">${row.distanceText}</div><div class="cinema-price ${row.price === null ? "unverified" : ""}">${row.priceText}</div><div class="cinema-actions"><a href="${cleanExternalUrl(row.url, row.name)}" target="_blank" rel="noopener noreferrer">${row.actionLabel || "看场次"} ↗</a><a href="${cleanExternalUrl(row.nav, row.name)}" target="_blank" rel="noopener noreferrer">导航 ↗</a></div></article>`).join("");
+    }
+
+    function renderSources() {
+      $("#sources-list").innerHTML = sourceData.map(([label, type, url]) => `<a class="source-link" href="${url}" target="_blank" rel="noopener noreferrer"><span class="source-label">${label}</span><span class="source-type">${type} ↗</span></a>`).join("");
+    }
+
+    function renderChecklist() {
+      const items = ["电影票和场次截图", "烤匠是否开餐、是否能取号", "天气与短时降雨", "手机电量 / 充电宝 / 雨伞", "两人约定电影前集合楼层"];
+      const saved = JSON.parse(safeGet("day-note-checklist", "{}"));
+      $("#checklist-items").innerHTML = items.map((label, index) => `<label class="check-item ${saved[index] ? "done" : ""}"><input type="checkbox" data-check="${index}" ${saved[index] ? "checked" : ""}><span>${label}</span></label>`).join("");
+      updateChecklistProgress();
+    }
+    function updateChecklistProgress() {
+      const checks = $$("[data-check]");
+      const count = checks.filter(c => c.checked).length;
+      $("#check-progress").style.width = `${checks.length ? count / checks.length * 100 : 0}%`;
+      checks.forEach(c => c.closest(".check-item")?.classList.toggle("done", c.checked));
+    }
+
+    function setCurrentNav() {
+      const ids = window.matchMedia("(max-width: 780px)").matches ? ["timeline", "map", "eat", "movie", "sources"] : ["timeline", "eat", "movie", "sources"];
+      const targets = ids.map(id => document.getElementById(id));
+      const current = targets.reduce((best, el) => !el ? best : (el.getBoundingClientRect().top <= 130 ? el : best), targets[0]);
+      $$("[data-nav]").forEach(link => link.setAttribute("aria-current", String(current && link.dataset.nav === current.id)));
+    }
+
+    renderTimeline(); renderCinemas(); renderSources(); renderChecklist(); restoreQueueStatus();
+    $("#departure-form").addEventListener("submit", estimateDeparture);
+    $("#departure-mode").addEventListener("change", () => { if ($("#departure-origin").value.trim()) estimateDeparture(); });
+    $("#queue-form").addEventListener("submit", saveQueueStatus);
+    $("#queue-meituan-link").addEventListener("click", () => { $("#queue-feedback").textContent = "已打开美团搜索入口；查看朝阳大悦城 7F 门店后，回来更新当前状态。"; });
+    $$('a[href]').forEach(link => { if (/\s/.test(link.getAttribute('href') || '')) link.href = mapLink('朝阳大悦城'); });
+    setMapPlace("meet");
+
+    $("#timeline-list").addEventListener("click", event => {
+      const card = event.target.closest(".timeline-card");
+      if (!card) return;
+      if (event.target.closest("[data-complete]")) { markDone(event.target.closest("[data-complete]")); return; }
+      if (event.target.closest("[data-planb]")) { const panel = card.querySelector(`[data-planb-panel="${event.target.dataset.planb}"]`); panel?.classList.toggle("open"); return; }
+      const item = timelineData.find(x => x.id === card.dataset.id);
+      $$(".timeline-card").forEach(x => x.classList.toggle("active", x === card));
+      if (item) setMapPlace(item.mapId, true);
+    });
+    $("#timeline-list").addEventListener("keydown", event => { if ((event.key === "Enter" || event.key === " ") && event.target.matches(".timeline-card")) { event.preventDefault(); event.target.click(); } });
+    $$(".map-marker").forEach(marker => { marker.addEventListener("click", () => setMapPlace(marker.dataset.mapId)); marker.addEventListener("keydown", event => { if (event.key === "Enter" || event.key === " ") { event.preventDefault(); setMapPlace(marker.dataset.mapId); } }); });
+    $$("[data-map-filter]").forEach(button => button.addEventListener("click", () => setMapFilter(button.dataset.mapFilter)));
+    $("#recenter").addEventListener("click", () => { setMapFilter("all"); setMapPlace("meet"); });
+    $("#map-timeline-link").addEventListener("click", () => { $("#timeline").scrollIntoView({ behavior: "smooth", block: "start" }); });
+    $$("[data-floor-filter]").forEach(button => button.addEventListener("click", () => { const floor = button.dataset.floorFilter; $$("[data-floor-filter]").forEach(b => b.setAttribute("aria-pressed", String(b === button))); $$(".shop-card").forEach(card => card.hidden = floor !== "all" && card.dataset.floor !== floor); }));
+    $("#evening-only").addEventListener("change", renderCinemas); $("#sort-cinema").addEventListener("change", renderCinemas);
+    $("#checklist-items").addEventListener("change", event => { if (!event.target.matches("[data-check]")) return; const saved = JSON.parse(safeGet("day-note-checklist", "{}")); saved[event.target.dataset.check] = event.target.checked; safeSet("day-note-checklist", JSON.stringify(saved)); updateChecklistProgress(); });
+    $("#print-page").addEventListener("click", () => window.print());
+    $("#share-page").addEventListener("click", async () => { const payload = { title: document.title, text: "8/29 朝阳大悦城一日约会攻略", url: location.href }; try { if (navigator.share) await navigator.share(payload); else { await navigator.clipboard.writeText(location.href); $("#load-status").textContent = "链接已复制 · 可发送给同行朋友"; } } catch {} });
+    const observer = new IntersectionObserver(setCurrentNav, { threshold: [0, .2, .6], rootMargin: "-80px 0px -55% 0px" });
+    ["timeline", "map", "eat", "movie", "sources"].forEach(id => { const el = document.getElementById(id); if (el) observer.observe(el); });
+    window.addEventListener("scroll", setCurrentNav, { passive: true });
+    setCurrentNav();
+  </script>
+</body>
+</html>
